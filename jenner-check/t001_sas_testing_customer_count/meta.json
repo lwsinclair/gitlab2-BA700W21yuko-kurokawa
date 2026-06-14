@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sas_testing_customer_count",
+  "source_file": "SAS_Testing.sas + Customer_Count.sql",
+  "source_blob_sha": "33e7aa00af09534d1978a665729a63794ee36a1b (SAS_Testing.sas); 01e92a9f28c8a40ed1cb90fb6d0bb1a23fd6b780 (Customer_Count.sql)",
+  "source_commit": "9a7ce1070e2b11a45b89f412dac2d92e322b47c7",
+  "tier": "real_data",
+  "notes": "Keeps the repo's DATA _null_ smoke step verbatim from SAS_Testing.sas, then wraps the Customer_Count.sql query (count(gender) from customers) in PROC SQL against a 10-row inline customers sample. Returns customer_count=10. proc setinit from SAS_Testing.sas omitted: it reports site license/product info (environment-specific) and is not part of a runnable demonstration."
+}
